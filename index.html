@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aditya Rawat</title>
+
+    <!-- link for font awesome and poppins -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="index.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar" aria-label="main navigation">
+        <a href="#home" class="logo">Aditya Rawat</a>
+        <ul class="nav-links">
+          <li>
+            <a href="#home">Home</a>
+          </li>
+          <li>
+            <a href="#projects">Projects</a>
+          </li>
+          <li>
+            <a href="#skills">Skills</a>
+          </li>
+          <li>
+            <a href="#testimonials">Testimonials</a>
+          </li>
+          <li>
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label=" toggler of theme"
+        >
+          🌙
+        </button>
+      </nav>
+    </header>
+
+    <!-- hero starts here -->
+    <section id="home" class="hero" aria-label="homepage">
+      <div class="hero-text">
+        <h1>Hello, I am</h1>
+        <h1><span class="typed-text"></span></h1>
+        <a href="#projects" class="btn-primary" aria-label="view my projects"
+          >My Projects</a
+        >
+        <a href="#projects" class="btn-primary" aria-label="view my projects"
+          >My Skills</a
+        >
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/buildwithadi/"  target="_blank" aria-label="LinkedIn"
+            ><img
+              src="https://img.icons8.com/color/48/000000/linkedin.png"
+              alt="LinkedIn"
+          /></a>
+          <a href="https://github.com/buildwithadi" target="_blank" aria-label="GitHub"
+            ><img
+              src="https://img.icons8.com/color/48/000000/github.png"
+              alt="GitHub"
+          /></a>
+          <a href="https://x.com/buildwithadii" target="_blank" aria-label="Twitter"
+            ><img
+              src="https://img.icons8.com/color/48/000000/twitter.png"
+              alt="Twitter"
+          /></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img
+          src="static/photo.png"
+          alt=""
+        />
+      </div>
+    </section>
+
+    <!-- projects section -->
+
+    <section
+      id="projects"
+      class="recent-projectss"
+      role="region"
+      aria-label="projects section"
+    >
+      <h2>Recent projects</h2>
+      <div class="projects-grid">
+        <div class="projects-card">
+          <img
+            src="static/gridsphere.png"
+            alt=""
+          />
+          <div class="overlay">
+            <h3>Grid Sphere</h3>
+            <div class="buttons">
+              <a class="btn" href="https://gridsphere.in/" target="_blank">Live Demo</a>
+            </div>
+          </div>
+        </div>
+        <div class="projects-card">
+          <img
+            src="static/twc.png"
+            alt=""
+          />
+          <div class="overlay">
+            <h3>Train with Chandan</h3>
+            <div class="buttons">
+              <a class="btn" href="https://trainwithchandan.com/" target="_blank">Live Demo</a>
+            </div>
+          </div>
+        </div>
+        <div class="projects-card">
+          <img
+            src="static/basurajas.png"
+            alt=""
+          />
+          <div class="overlay">
+            <h3>Basurajas Engineers</h3>
+            <div class="buttons">
+              <a class="btn" href="https://basurajas.com/">Live Demo</a>
+            </div>
+          </div>
+        </div>
+        <div class="projects-card">
+          <img
+            src="static/legaldoon.png"
+            alt=""
+          />
+          <div class="overlay">
+            <h3>Legal Doon</h3>
+            <div class="buttons">
+              <a class="btn" href="https://legaldoon.com/">Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section
+      id="skills"
+      role="region"
+      class="services"
+      aria-label="services section"
+    >
+      <h2>My Skills</h2>
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <h3>RAG Agent Development</h3>
+          <p>
+            Developed RAG agents in real life, the RAG agent is deployed and used my multiple users on daily basis. 
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fa-solid fa-paintbrush"></i>
+          </div>
+          <h3>Frontend   Development</h3>
+          <p>
+            Have experties in developing the front of the website using tools like React, Tailwindcss, wordpress and Elementor.
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Backend Development</h3>
+          <p>
+            Have worked on project heavy with the backend. Worked on project having Django Rest Framework as backend. Currently, learning Node.js for backend development.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <h2>What People Are Saying</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <img
+            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+            alt="Jane Doe"
+          />
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Architecto
+            id ducimus molestiae placeat impedit dolores repudiandae animi.
+            Perspiciatis impedit natus sint facere magni vitae incidunt, quasi
+            maiores voluptas accusamus cum.
+          </p>
+          <h4>Jane Doe</h4>
+          <span>Software Engineer, Google</span>
+        </div>
+        <div class="testimonial-card">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+            alt="John Smith"
+          />
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+            velit deleniti modi voluptatem eos? Quaerat illum magnam quisquam
+            quia vero, vitae quos, veniam iste, earum voluptatum perferendis
+            harum aspernatur quis!
+          </p>
+          <h4>John Smith</h4>
+          <span>Project Manager, Microsoft</span>
+        </div>
+        <div class="testimonial-card">
+          <img
+            src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=400&q=80"
+            alt="Peter Jones"
+          />
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi autem
+            voluptas aut, praesentium aliquam laboriosam, dicta, ipsam tempore
+            aliquid nihil inventore in odio maxime sapiente mollitia fugiat
+            quasi tenetur quis.
+          </p>
+          <h4>Peter Jones</h4>
+          <span>Student</span>
+        </div>
+        <div class="testimonial-card">
+          <img
+            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80"
+            alt="Mary Johnson"
+          />
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eum
+            deleniti cum reprehenderit amet quia doloremque? Repellendus
+            voluptate nobis velit porro, ea rerum perferendis! Aperiam optio
+            commodi quisquam itaque? Vel, atque.
+          </p>
+          <h4>Mary Johnson</h4>
+          <span>Student</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Get In Touch</h2>
+      <div class="contact-container">
+        
+        <div class="contact-info">
+          <h3>Let's talk about everything!</h3>
+          <p>
+            Don't like forms? Send me an email. 👋
+          </p>
+          
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <span>Email:</span>
+              <a href="mailto:contact@adityarawat.com">contact@adityarawat.com</a>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <span>Location:</span>
+              <p>Dehradun, India</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-briefcase"></i>
+            <div>
+              <span>Status:</span>
+              <p>Open for Internships</p>
+            </div>
+          </div>
+        </div>
+
+        <form action="#" method="POST" class="contact-form">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <input type="text" name="subject" placeholder="Subject" required />
+          </div>
+          <div class="form-group">
+            <textarea name="message" placeholder="Write your message..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="site footer">
+      <div class="footer-column about">
+        <h3>Aditya Rawat</h3>
+        <p>
+          I am a tech enthusiast always open to learning and building. I craft
+          products using modern tools and open-source libraries — focused on
+          frontend, backend and intelligent systems.
+        </p>
+      </div>
+
+      <div class="footer-column links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h4>Connect</h4>
+        <p class="contact-text">Find me on social media and GitHub</p>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/buildwithadi/" target="_blank" aria-label="LinkedIn">
+            <img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" />
+          </a>
+          <a href="https://github.com/buildwithadi" target="_blank" aria-label="GitHub">
+            <img src="https://img.icons8.com/color/48/000000/github.png" alt="GitHub" />
+          </a>
+          <a href="https://x.com/buildwithadii" target="_blank" aria-label="Twitter">
+            <img src="https://img.icons8.com/color/48/000000/twitter.png" alt="Twitter" />
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom" role="contentinfo">
+        <span>© 2025 Aditya Rawat</span>
+        <span class="built-with">Built with <span aria-hidden="true">❤️</span></span>
+      </div>
+    </footer>
+  </body>
+</html>
